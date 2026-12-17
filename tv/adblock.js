@@ -4,7 +4,8 @@
 // 규칙 출처: uBlock Origin(uAssets filters.txt)·Brave 목록의 유튜브 규칙
 //   json-prune(adPlacements/playerAds/adSlots), trusted-replace-xhr-response("adPlacements"→"no_ads"),
 //   set(ytInitialPlayerResponse.*), json-prune(reelWatchEndpoint.adClientParams.isAd)
-// 이 파일은 TV가 켤 때마다 GitHub에서 새로 받는다: 여기만 고쳐 올리면 TV에 다시 설치하지 않아도 된다.
+// 이 파일은 TV가 켤 때마다 공개 배포 저장소(cleartube-releases/tv/adblock.js)에서 새로 받는다:
+// 여기를 고친 뒤 그 저장소에도 같은 파일을 올리면 TV에 다시 설치하지 않아도 된다.
 (function () {
   if (window.__clearTube) return;
   window.__clearTube = { cleaned: 0 };
